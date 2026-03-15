@@ -1,0 +1,1 @@
+export { FilterProductUI } from './filter-product';

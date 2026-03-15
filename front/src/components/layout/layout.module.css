@@ -1,0 +1,30 @@
+.containerMain {
+    flex: 1;
+    display: flex;
+    max-width: 1240px;
+    margin: 0 auto;
+    width: 100%;
+    height: calc(100vh - 80px);
+}
+
+.menu {
+    flex-shrink: 0;
+}
+
+@media (max-width: 599px) {
+    .containerMain {
+        gap: 6px;
+    }
+}
+  
+@media (min-width: 600px) {
+    .containerMain {
+        gap: 10px;
+    }
+}
+
+@media (min-width: 905px) {
+    .containerMain {
+        gap: 16px;
+    }
+}

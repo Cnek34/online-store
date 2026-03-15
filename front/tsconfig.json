@@ -1,0 +1,13 @@
+{
+  "include": ["src"],
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@components": ["src/components"],
+      "@ui": ["src/components/ui"],
+      "@icons/*": ["src/icons/*"],
+      "@pages": ["src/pages"],
+    },
+    "jsx": "react-jsx"
+  }
+}

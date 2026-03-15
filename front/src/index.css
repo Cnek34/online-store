@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --body-text-lg-font-size: 1.125rem;
+  --body-text-lg-line-height: 1.75rem;
+  --body-text-base-font-size: 1rem;
+  --body-text-base-line-height: 1.5rem;
+  --body-text-sm-font-size: 0.875rem;
+  --body-text-sm-line-height: 1.25rem;
+  --body-text-xs-font-size: 0.75rem;
+  --body-text-xs-line-height: 1rem;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}

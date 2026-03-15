@@ -1,0 +1,1 @@
+export { NewsEntriesUI } from './news-entries';

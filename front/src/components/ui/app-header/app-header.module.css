@@ -1,0 +1,153 @@
+:root {
+  --header-bg: #3B85F6;
+  --header-radius: 0 0 16px 0;
+  --header-text-main: #ffffff;
+  --header-text-secondary: #e5e7eb;
+  --header-avatar-bg: #6b7280;
+}
+
+.header {
+  background-color: var(--header-bg);
+  border-radius: var(--header-radius);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+  width: 95%;
+  margin-bottom: 14px;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.burger {
+  height: 36px;
+  width: 36px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: rgba(15, 23, 42, 0.18) url('@icons/Justify.svg') center no-repeat;
+  background-size: 18px 18px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.burger:hover {
+  background-color: rgba(15, 23, 42, 0.28);
+}
+
+.burger:active {
+  transform: scale(0.96);
+}
+
+.titleWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 24px;
+  color: var(--header-text-main);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 10px 4px 4px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.18);
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background-color: var(--header-avatar-bg);
+}
+
+.profileText {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.profileLabel {
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--header-text-secondary);
+}
+
+.profileName {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--header-text-main);
+}
+
+@media (min-width: 1440px) {
+  .title {
+    font-size: 3rem;
+    line-height: 3rem;
+  }
+}
+
+@media (min-width: 1240px) {
+  .title {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+}
+
+@media (min-width: 905px) {
+  .title {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
+@media (min-width: 600px) {
+  .title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+@media (max-width: 599px) {
+  .title {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+
+  .profileText {
+    display: none;
+  }
+
+  .container {
+    padding-inline: 12px;
+  }
+
+  .header {
+    margin-bottom: 6px;
+  }
+}
