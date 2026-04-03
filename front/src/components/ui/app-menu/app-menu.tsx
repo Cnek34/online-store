@@ -9,11 +9,9 @@ import BrendsIcon from '@icons/Brends.svg';
 import UsersIcon from '@icons/Users.svg';
 import BarChartSteps from '@icons/BarChartSteps.svg';
 
-interface AppMenuUIProps {
-  isOpen: boolean;
-}
+import { TAppMenuUIProps } from './type'
 
-export const AppMenuUI: FC<AppMenuUIProps> = ({ isOpen }) => {
+export const AppMenuUI: FC<TAppMenuUIProps> = ({ isOpen, handleMenuItemClick }) => {
   const linkClass = ({ isActive }: { isActive: boolean }) =>
     `${styles.menuItem} ${isActive ? styles.active : ''}`;
 
@@ -30,7 +28,7 @@ export const AppMenuUI: FC<AppMenuUIProps> = ({ isOpen }) => {
     <nav className={`${styles.menu} ${isOpen ? styles.open : ''}`}>
       <div className={styles.menuContent}>
         {menuItems.map(({ to, icon, label }) => (
-          <NavLink key={to} to={to} className={linkClass}>
+          <NavLink key={to} to={to} className={linkClass} onClick={handleMenuItemClick}>
             <div className={styles.iconWrapper}>
               <img src={icon} alt={label} className={styles.icon} />
             </div>

@@ -1,0 +1,1 @@
+export { ProductUI } from './product';

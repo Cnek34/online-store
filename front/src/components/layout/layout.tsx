@@ -11,11 +11,15 @@ export const Layout: FC = () => {
     <>
       <AppHeader onMenuToggle={() => setMenuOpen(!menuOpen)} />
 
+      {menuOpen && (
+        <div
+          className={styles.overlay}
+          onClick={() => setMenuOpen(false)}
+        />
+      )}
+      
       <main className={styles.containerMain}>
-        <div className={styles.menu}>
-          <AppMenu isOpen={menuOpen} />
-        </div>
-
+        <AppMenu isOpen={menuOpen} onMenuClose={() => setMenuOpen(false)} />
         <Outlet />
       </main>
     </>

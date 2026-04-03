@@ -1,13 +1,14 @@
 import { FC } from 'react';
 import { AppMenuUI } from '@ui';
+import { TAppMenuProps } from './type'
 
-interface AppMenuProps {
-    isOpen: boolean;
-}
+export const AppMenu: FC<TAppMenuProps> = ({ isOpen, onMenuClose }) => {
 
-export const AppMenu: FC<AppMenuProps> = ({ isOpen }) => {
+    const handleMenuItemClick = () => {
+        onMenuClose();
+      };
 
     return (
-        <AppMenuUI isOpen={isOpen} />
+        <AppMenuUI isOpen={isOpen} handleMenuItemClick={handleMenuItemClick} />
     );
 }

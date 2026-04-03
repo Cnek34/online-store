@@ -1,0 +1,194 @@
+.panel {
+  width: 100%;
+  background: #F3F4F6;
+  border-radius: 16px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.65);
+  padding: 16px;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.selectAll {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.selectAllCheckbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid  #374151;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+}
+
+.selectAllCheckbox:checked {
+  background-color: #3B85F6;
+  border-color: #3B85F6;
+}
+
+.selectAllCheckbox:checked::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  top: 2px;
+  left: 6px;
+}
+
+.selectAllText {
+  font-size: var(--body-text-base-font-size);
+  line-height: var(--body-text-base-line-height);
+  color: #94A3B8;
+}
+
+.topRight {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.selectedCount {
+  font-size: var(--body-text-base-font-size);
+  line-height: var(--body-text-base-line-height);
+  color: #94A3B8;
+  text-align: center;
+}
+
+.pagination {
+  display: flex;
+}
+
+.pageButton {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: #ffffff;
+  border: 2px solid #CBD5E1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.buttonDelete {
+  border-radius: 5px;
+  border-color: #E11D48;
+  transition: all 0.2s ease;
+}
+
+
+.buttonDelete:hover {
+  background-color: #e90023;
+}
+
+.buttonDelete:hover :is(.iconBtnDelete) {
+  filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(24%) hue-rotate(359deg) brightness(107%) contrast(106%);
+}
+
+.buttonDelete:active {
+  animation: shake 0.3s ease;
+}
+
+.iconBtnDelete {
+  filter: brightness(0) saturate(100%) invert(19%) sepia(92%) saturate(3196%) hue-rotate(335deg) brightness(90%) contrast(95%);
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-2px);
+  }
+  75% {
+    transform: translateX(2px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.pageButtonLeft {
+  border-radius: 5px 0px 0px 5px;
+}
+
+.pageButtonRight {
+  border-radius: 0px 5px 5px 0px;
+}
+
+.productsGrid {
+  max-width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
+@media (max-width: 904px) {
+  .selectAllText,
+  .selectedCount {
+    font-size: var(--body-text-sm-font-size);
+    line-height: var(--body-text-sm-line-height);
+  }
+
+  .pageButton {
+    width: 35px;
+    height: 35px;
+  }
+
+  .topRight {
+    gap: 10px;
+  }
+
+  .productsGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 599px) {
+  .pageButton {
+    width: 30px;
+    height: 30px;
+  }
+
+  .selectAllCheckbox {
+    width: 18px;
+    height: 18px;
+  }
+
+  .selectAllText,
+  .selectedCount {
+    font-size: var(--body-text-xs-font-size);
+    line-height: var(--body-text-xs-line-height);
+  }
+
+  .selectAll,
+  .topRight {
+    gap: 5px;
+  }
+
+  .panel {
+    width: 100%;
+    background: #F3F4F6;
+    border-radius: 16px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.65);
+    padding: 10px;
+  }
+
+  .productsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

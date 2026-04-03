@@ -1,0 +1,36 @@
+.container {
+    border-radius: 4px;
+    background-color: #E11D48;
+    padding: 12px 16px;
+    position: fixed;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 50;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    animation: dropDown 0.35s ease-out;
+}
+
+.label {
+    font-size: var(--body-text-base-font-size);
+    line-height: var(--body-text-base-line-height);
+    color: #fff;
+}
+
+@keyframes dropDown {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+@media (max-width: 599px) {
+    .label {
+        font-size: var(--body-text-sm-font-size);
+        line-height: var(--body-text-sm-line-height);
+    }
+}

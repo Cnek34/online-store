@@ -12,6 +12,8 @@
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
   width: 95%;
   margin-bottom: 14px;
+  position: relative;
+  z-index: 1000;
 }
 
 .container {
@@ -31,14 +33,21 @@
 }
 
 .burger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   height: 36px;
   width: 36px;
-  border-radius: 999px;
+  border-radius: 8px;
   border: none;
   cursor: pointer;
-  background: rgba(15, 23, 42, 0.18) url('@icons/Justify.svg') center no-repeat;
   background-size: 18px 18px;
   transition: background-color 0.2s ease, transform 0.1s ease;
+  background-color: rgba(15, 23, 42, 0.18);
+}
+
+.iconBtn {
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(25%) hue-rotate(70deg) brightness(108%) contrast(108%);
 }
 
 .burger:hover {
@@ -74,7 +83,7 @@
   align-items: center;
   gap: 10px;
   padding: 4px 10px 4px 4px;
-  border-radius: 999px;
+  border-radius: 8px;
   background: rgba(15, 23, 42, 0.18);
 }
 
@@ -82,7 +91,7 @@
   flex-shrink: 0;
   width: 32px;
   height: 32px;
-  border-radius: 999px;
+  border-radius: 8px;
   background-color: var(--header-avatar-bg);
 }
 

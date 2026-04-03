@@ -1,6 +1,7 @@
 import { FC } from 'react';
 import styles from './app-header.module.css';
 import { TAppHeaderUIProps } from './type';
+import JustifyIcon from '@icons/Justify.svg';
 
 export const AppHeaderUI: FC<TAppHeaderUIProps> = ({ userName, onMenuToggle }) => {
   return (
@@ -12,7 +13,11 @@ export const AppHeaderUI: FC<TAppHeaderUIProps> = ({ userName, onMenuToggle }) =
             className={styles.burger}
             aria-label="Открыть меню"
             onClick={() => onMenuToggle()}
-          />
+          >
+            <div className={styles.iconWrapperBtn}>
+                <img src={JustifyIcon} alt="Меню" className={styles.iconBtn} />
+            </div>
+          </button>
 
           <div className={styles.titleWrapper}>
             <p className={styles.title}>Admin Panel</p>

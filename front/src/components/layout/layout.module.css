@@ -14,6 +14,14 @@
 @media (max-width: 599px) {
     .containerMain {
         gap: 6px;
+        position: relative;
+    }
+
+    .overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.3);
+        z-index: 999;
     }
 }
   

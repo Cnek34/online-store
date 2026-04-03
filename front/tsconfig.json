@@ -1,13 +1,18 @@
 {
   "include": ["src"],
   "compilerOptions": {
-    "baseUrl": "./",
     "paths": {
-      "@components": ["src/components"],
-      "@ui": ["src/components/ui"],
-      "@icons/*": ["src/icons/*"],
-      "@pages": ["src/pages"],
+      "@components": ["./src/components"],
+      "@ui": ["./src/components/ui"],
+      "@icons/*": ["./src/icons/*"],
+      "@pages": ["./src/pages"],
+      "@utils-types": ["./src/utils/types"]
     },
-    "jsx": "react-jsx"
+
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true
   }
 }

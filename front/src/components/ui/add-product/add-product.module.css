@@ -1,0 +1,221 @@
+.container {
+    width: 100%;
+    border-radius: 16px;
+    background-color: #F3F4F6;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.65);
+    padding: 23px 42px;
+    margin-bottom: 25px;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 24px;
+}
+
+.filterGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.input {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #6B7280;
+    font-size: var(--body-text-sm-font-size);
+    line-height: var(--body-text-sm-line-height);
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.inputActive {
+    color: #64748B;
+}
+
+.label {
+    font-size: var(--body-text-base-font-size);
+    line-height: var(--body-text-base-line-height);
+    color: #64748B;
+}
+
+.input::placeholder {
+    color: #CBD5E1;
+}
+
+.input:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.6);
+}
+
+.priceGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.priceInputs {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+}
+
+.priceInput {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #64748B;
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+    font-size: var(--body-text-sm-font-size);
+    line-height: var(--body-text-sm-line-height);
+}
+
+.dash {
+    font-size: var(--body-text-sm-font-size);
+    line-height: var(--body-text-sm-line-height);
+    color: #64748B;
+}
+
+.addProductBtn {
+    display: flex;
+    border-radius: 4px;
+    border: 2px dashed #6B7280;
+    background-color: #CBD5E1;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 10px;
+    gap: 12px;
+    width: auto;
+}
+
+.addProductBtn:hover {
+    background-color: #4B5563;
+    border: 2px dashed #E5E7EB;
+}
+
+.addProductBtn:hover :is(.iconBtn, .labelBtn) {
+    filter: brightness(0) saturate(100%) invert(99%) sepia(4%) saturate(1268%) hue-rotate(177deg) brightness(94%) contrast(96%);
+}
+
+.addProductBtn:active {
+    border: 2px dashed #6B7280;
+    background-color: #CBD5E1;
+}
+
+.iconWrapperBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.labelBtn {
+    color: #6B7280;
+    font-size: var(--body-text-base-font-size);
+    line-height: var(--body-text-base-line-height);
+}
+
+.mediaGroup {
+    display: flex;
+    grid-column: span 2;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.inputRequired {
+    border: 1px solid #E11D48;
+}
+
+@media (max-width: 904px) {
+    .filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px 20px;
+    }
+
+    .label {
+        font-size: var(--body-text-sm-font-size);
+        line-height: var(--body-text-sm-line-height);
+    }
+
+    .container {
+        padding: 15px 30px;
+        margin-bottom: 20px;
+    }
+
+    .input {
+        font-size: var(--body-text-xs-font-size);
+        line-height: var(--body-text-xs-line-height);
+    }
+
+    .pricePlaceholder {
+        font-size: var(--body-text-xs-font-size);
+        line-height: var(--body-text-xs-line-height);
+    }
+
+    .footer {
+        margin-top: 10px;
+    }
+
+    .labelBtn {
+        font-size: var(--body-text-sm-font-size);
+        line-height: var(--body-text-sm-line-height);
+    }
+
+    .iconBtn {
+        width: 20px;
+        height: 20px;
+    }
+
+    .mediaGroup {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 599px) {
+    .filters {
+        grid-template-columns: 1fr;
+        gap: 8px 14px;
+    }
+
+    .container {
+        padding: 10px 20px;
+        margin-bottom: 10px;
+    }
+
+    .label {
+        font-size: var(--body-text-xs-font-size);
+        line-height: var(--body-text-xs-line-height);
+    }
+
+    .labelBtn {
+        font-size: var(--body-text-xs-font-size);
+        line-height: var(--body-text-xs-line-height);
+    }
+
+    .iconBtn {
+        width: 16px;
+        height: 16px;
+    }
+
+    .mediaGroup {
+        grid-column: span 1;
+        justify-content: flex-start;
+    }
+    
+
+    .addProductBtn {
+        gap: 1px;
+        padding: 4px 5px;
+    }
+
+    .input {
+        padding: 5px 8px;
+    }
+}

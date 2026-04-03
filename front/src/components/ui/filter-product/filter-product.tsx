@@ -2,6 +2,7 @@ import { FC } from 'react';
 import styles from './filter-product.module.css';
 
 import Magnifier from '@icons/Magnifier.svg';
+import { CustomSelect } from '@components';
 
 
 export const FilterProductUI: FC = () => {
@@ -18,37 +19,10 @@ export const FilterProductUI: FC = () => {
           />
         </div>
 
-        <div className={styles.filterGroup}>
-          <label className={styles.label}>Бренд:</label>
-          <button type="button" className={styles.select}>
-            <span className={styles.selectValue}>Бренд</span>
-            <span className={styles.selectCaret} />
-          </button>
-        </div>
-
-        <div className={styles.filterGroup}>
-          <label className={styles.label}>Цвет:</label>
-          <button type="button" className={styles.select}>
-            <span className={styles.selectValue}>Цвет</span>
-            <span className={styles.selectCaret} />
-          </button>
-        </div>
-
-        <div className={styles.filterGroup}>
-          <label className={styles.label}>Поиск в категории:</label>
-          <button type="button" className={styles.select}>
-            <span className={styles.selectValue}>Все категории</span>
-            <span className={styles.selectCaret} />
-          </button>
-        </div>
-
-        <div className={styles.filterGroup}>
-          <label className={styles.label}>Модель:</label>
-          <button type="button" className={styles.select}>
-            <span className={styles.selectValue}>Модель</span>
-            <span className={styles.selectCaret} />
-          </button>
-        </div>
+        <CustomSelect label={'Бренд'} />
+        <CustomSelect label={'Цвет'} />
+        <CustomSelect label={'Категория'} />
+        <CustomSelect label={'Модель'} />
 
         <div className={styles.priceGroup}>
           <label className={styles.label}>Цена, ₽</label>
@@ -56,21 +30,14 @@ export const FilterProductUI: FC = () => {
             <input
               className={`${styles.priceInput} ${styles.input}`}
               type="text"
-              placeholder="Поиск..."
+              placeholder="От:"
             />
             <span className={styles.dash}>—</span>
             <input
               className={`${styles.priceInput} ${styles.input}`}
               type="text"
-              placeholder="Поиск..."
+              placeholder="До:"
             />
-            {/* <div className={styles.priceInput}>
-              <span className={styles.pricePlaceholder}>От:</span>
-            </div>
-            <span className={styles.dash}>—</span>
-            <div className={styles.priceInput}>
-              <span className={styles.pricePlaceholder}>До:</span>
-            </div> */}
           </div>
         </div>
       </div>

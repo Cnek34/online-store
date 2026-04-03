@@ -18,6 +18,7 @@ export const NewsEntriesUI: FC<NewsEntriesUIProps> = ({ mockEntries }) => {
       <ul className={styles.table} role="list">
         {mockEntries.map((item) => (
             <NewsItem
+              key={item.id}
               id={item.id}
               title={item.title}
               views={item.views}

@@ -1,9 +1,10 @@
 .container {
-    width: 95%;
+    width: 100%;
     border-radius: 16px;
     background-color: #F3F4F6;
     box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.65);
     padding: 23px 42px;
+    margin-bottom: 25px;
 }
 
 .filters {
@@ -47,33 +48,6 @@
     box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.6);
 }
 
-.select {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 12px;
-    border-radius: 8px;
-    border: 1px solid #6B7280;
-    background-color: #FFFFFF;
-    cursor: pointer;
-    box-sizing: border-box;
-    font-size: var(--body-text-sm-font-size);
-    line-height: var(--body-text-sm-line-height);
-}
-
-.selectValue {
-    color: #CBD5E1;
-}
-
-.selectCaret {
-    width: 0;
-    height: 0;
-    border-left: 6px solid transparent;
-    border-right: 6px solid transparent;
-    border-top: 6px solid #64748B;
-}
-
 .priceGroup {
     display: flex;
     flex-direction: column;
@@ -84,7 +58,7 @@
     display: grid;
     justify-content: center;
     align-items: center;
-    grid-template-columns: minmax(100px, 1fr) auto minmax(100px, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     gap: 8px;
 }
 
@@ -98,12 +72,6 @@
     font-size: var(--body-text-sm-font-size);
     line-height: var(--body-text-sm-line-height);
 }
-
-/* .pricePlaceholder {
-    font-size: var(--body-text-sm-font-size);
-    line-height: var(--body-text-sm-line-height);
-    color: #CBD5E1;
-} */
 
 .dash {
     font-size: var(--body-text-sm-font-size);
@@ -172,11 +140,6 @@
         line-height: var(--body-text-xs-line-height);
     }
 
-    .select {
-        font-size: var(--body-text-xs-font-size);
-        line-height: var(--body-text-xs-line-height);
-    }
-
     .pricePlaceholder {
         font-size: var(--body-text-xs-font-size);
         line-height: var(--body-text-xs-line-height);
@@ -200,6 +163,7 @@
 @media (max-width: 599px) {
     .filters {
         grid-template-columns: 1fr;
+        gap: 8px 14px;
     }
 
     .container {
@@ -219,5 +183,9 @@
     .iconBtn {
         width: 16px;
         height: 16px;
+    }
+
+    .input {
+        padding: 5px 8px;
     }
 }

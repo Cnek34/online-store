@@ -1,7 +1,7 @@
 import styles from './news-page.module.css';
 import { FC } from 'react';
 
-import { AppMenu, AppMenuOpen, HeaderPage, NewsEntries } from '@components';
+import { AppMenu, HeaderPage, NewsEntries } from '@components';
 import NewsPaperIcon from '@icons/NewsPaper.svg?react';
 
 export const NewsPage: FC = () => {
@@ -11,6 +11,9 @@ export const NewsPage: FC = () => {
         pageTitle="Новости"
         pageTitleButton="Добавить новую запись"
         icon={NewsPaperIcon}
+        onClick={() => {
+          console.log('Добавить новую запись');
+        }}
       />
 
       <div className={styles.content}>

@@ -17,8 +17,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 20px;
-    height: 20px;
+    width: 30px;
+    height: 30px;
 }
 
 .iconWrapperBtn {
@@ -35,6 +35,14 @@
 
 .label {
     color: #6B7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.iconLabel {
+    width: 25px;
+    height: 25px;
 }
 
 .labelBtn {
@@ -72,11 +80,6 @@
     .labelBtn {
         display: none;
     }
-
-    .label {
-        font-size: 1rem;
-        line-height: 1.5rem;
-    }
 }
 
 @media (min-width: 600px) {
@@ -84,19 +87,9 @@
         font-size: 1.25rem;
         line-height: 1.75rem;
     }
-
-    .iconWrapper {
-        width: 25px;
-        height: 25px;
-    }
 }
   
 @media (min-width: 1240px) {
-    .iconWrapper {
-        width: 30px;
-        height: 30px;
-    }
-
     .label {
         font-size: 1.5rem;
         line-height: 2rem;

@@ -8,7 +8,6 @@ import svgr from 'vite-plugin-svgr'
 const __filePath = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filePath);
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [
     react({
@@ -25,6 +24,7 @@ export default defineConfig({
       "@ui": path.resolve(__dirname, "./src/components/ui"),
       "@icons": path.resolve(__dirname, "./src/icons"),
       "@pages": path.resolve(__dirname, "./src/pages"),
+      "@utils-types": path.resolve(__dirname, "./src/utils/types"),
     }
   }
 })

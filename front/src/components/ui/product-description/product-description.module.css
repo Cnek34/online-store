@@ -1,0 +1,60 @@
+.container {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.65);
+  padding: 23px 42px;
+  background-color: #F3F4F6;
+}
+
+.title {
+  margin: 0;
+  color: #6B7280;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.descriptionField {
+  margin-top: 9px;
+  width: 100%;
+  min-height: 170px;
+  border: 1px solid #6B7280;
+  border-radius: 16px;
+  padding: 10px 14px;
+  font-size: var(--body-text-base-font-size);
+  line-height: var(--body-text-base-line-height);
+  background-color: #FFFFFF;
+  outline: none;
+  resize: vertical;
+  color: #6B7280;
+}
+
+.inputRequired {
+    border-color: #E11D48;
+}
+
+@media (max-width: 904px) {
+  .container {
+    padding: 15px 30px;
+  }
+
+  .title {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+@media (max-width: 599px) {
+  .container {
+    padding: 10px 20px;
+  }
+}
+
+@media (min-width: 600px) {
+}
+
+@media (min-width: 1240px) {
+  .title {
+      font-size: 1.5rem;
+      line-height: 2rem;
+  }
+}
