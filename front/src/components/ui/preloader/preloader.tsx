@@ -1,7 +1,9 @@
 import styles from './preloader.module.css';
+import { FC } from 'react';
+import { PreloaderProps } from './type';
 
-export const Preloader = () => (
-  <div className={styles.preloader}>
-    <div className={styles.preloader_circle} />
+export const Preloader: FC<PreloaderProps> = ({className, size='lg'}) => (
+  <div className={`${styles.preloader} ${className}`}>
+    <div className={`${styles.preloader_circle} ${styles[size]}`} />
   </div>
 );

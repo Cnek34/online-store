@@ -22,3 +22,14 @@ export interface ProductFormData {
   description: string;
   files: File | null;
 }
+
+export interface ProductAnalysis {
+  name: string;
+  brand: string;
+  color: string;
+  category: string;
+  model: string;
+  price: number | null;
+  quantity: number | null;
+  evidence: string;
+}

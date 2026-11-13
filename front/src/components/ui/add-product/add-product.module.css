@@ -133,6 +133,38 @@
     border: 1px solid #E11D48;
 }
 
+.autoCompletion {
+    background-color: var(--header-bg);
+    color: #fff;
+    border-radius: 16px;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btnAi {
+    display: flex;
+    border-radius: 8px;
+    border: 2px solid #fff;
+    background-color: #3B85F6;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 10px;
+    gap: 12px;
+}
+
+.btnAi:hover {
+    background-color: #1E41AF;
+    border-color: #1E41AF;
+}
+
+.btnAi:active {
+    border: 2px solid #1E41AF;
+    background-color: #D9E9FE;
+}
+
 @media (max-width: 904px) {
     .filters {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -206,7 +238,7 @@
 
     .mediaGroup {
         grid-column: span 1;
-        justify-content: flex-start;
+        
     }
     
 
@@ -217,5 +249,14 @@
 
     .input {
         padding: 5px 8px;
+    }
+
+    .autoCompletion {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btnAi {
+        margin-left: auto;
     }
 }
