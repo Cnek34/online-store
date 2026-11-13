@@ -4,6 +4,9 @@ import styles from './add-product.module.css';
 import { AddProductUIProps } from './type'
 import { CustomSelect } from '@components';
 import FileEarmarkImage from '@icons/FileEarmarkImage.svg';
+import { useSelector } from '../../../services/store'
+import { getLoading } from '../../../services/slice/product-analyze-AI-slice'
+import { Preloader } from '@ui';
 
 
 export const AddProductUI: FC<AddProductUIProps> = ({
@@ -16,6 +19,7 @@ export const AddProductUI: FC<AddProductUIProps> = ({
   quantities,
   fileInputRef,
   handleFileSelect,
+  handleButtonAi,
   errors
 }) => {
   const {
@@ -25,9 +29,26 @@ export const AddProductUI: FC<AddProductUIProps> = ({
   } = register('files', {
     required: 'Файл обязателен'
   });
+  const isAnalysisLoading = useSelector(getLoading);
 
   return (
     <div className={`${styles.container}`}>
+      {form.files && (
+        <div className={styles.autoCompletion}>
+          <span>Заполнить парметры с помощью AI?</span>
+          {isAnalysisLoading ? (
+            <Preloader className={styles.preloader} size='sm' />
+          ) : (
+            <button 
+              className={styles.btnAi} 
+              type="button"
+              onClick={handleButtonAi}
+            >
+              Заполнить
+            </button>
+          )}
+        </div>
+      )}
       <div className={styles.filters}>
         <div className={styles.filterGroup}>
           <label className={styles.label}>Наименование:</label>

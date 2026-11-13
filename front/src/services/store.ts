@@ -6,9 +6,11 @@ import {
   } from 'react-redux';
   
 import { productsReducer } from './slice/product-slice';
+import { productAnalyzeAiReducer } from'./slice/product-analyze-AI-slice';
 
 const rootReducer = combineReducers({
     productsSlice: productsReducer,
+    productAnalyzeAiSlice :productAnalyzeAiReducer
 })
 
 const store = configureStore({

@@ -12,4 +12,5 @@ export type AddProductUIProps = {
     quantities: number[];
     fileInputRef: React.RefObject<HTMLInputElement | null>;
     handleFileSelect: (e: React.ChangeEvent<HTMLInputElement>) => void;
+    handleButtonAi: () => void;
 };
