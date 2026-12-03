@@ -9,6 +9,7 @@ const __filePath = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filePath);
 
 export default defineConfig({
+  base: '/online-store/',
   plugins: [
     react({
       babel: {

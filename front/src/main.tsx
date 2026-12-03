@@ -9,7 +9,7 @@ import store from './services/store';
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <Provider store={store}>
-      <BrowserRouter>
+      <BrowserRouter basename="/online-store">
         <App />
       </BrowserRouter>
     </Provider>
